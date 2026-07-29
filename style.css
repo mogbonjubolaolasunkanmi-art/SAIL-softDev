@@ -1,0 +1,43 @@
+/* h1 {
+    background-color: red;
+    height: 20px;
+} */
+ .test {
+    background-color: turquoise;
+    height: 100px;
+    width: 100px;
+     margin: 70px;
+    padding: 50px;
+    padding-top: 30px;
+    padding-left: 20px; 
+    border: 1px solid black;}
+
+    .test2 {
+    background-color: yellow;
+    height: 100px;
+    width: 100px;
+    margin: 70px;
+    padding: 50px;
+    padding-top: 30px;
+    padding-left: 20px; 
+    border: 1px solid black;}
+
+    .test3{
+        background-color: crimson;
+    height: 100px;
+    width: 100px;
+     margin: 70px;
+    padding: 50px;
+    padding-top: 30px;
+    padding-left: 20px; 
+    border: 1px solid black;}
+
+.parent {
+    background-color: blueviolet;
+    font-size: 25px;
+    height: 50vh;
+    display: flex;
+   /* flex-direction: colomn-reverse;
+    justify-content: flex-end; */
+    align-items: center;
+}
